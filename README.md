@@ -6,7 +6,7 @@
 <!-- Typing SVG -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=22&duration=3000&pause=1000&color=b700ff&center=true&vCenter=true&width=600&lines=%3E+Vibe+Coder+%7C+AI+Explorer;%3E+Cyberpunk+%2B+Anime+%3D+%E2%9C%93;%3E+Building+the+future%2C+one+prompt+at+a+time;%3E+git+commit+-m+%22vibing+in+the+matrix%22)](https://git.io/typing-svg)
 
-<img src="https://komarev.com/ghpvc/?username=zjrcn2016-lang&color=b700ff&style=flat-square&label=VISITORS" />
+<img src="https://komarev.com/ghpvc/?username=sakoGenz&color=b700ff&style=flat-square&label=VISITORS" />
 
 </div>
 
@@ -19,7 +19,7 @@
 ╔══════════════════════════════════════════╗
 ║          CHARACTER PROFILE               ║
 ╠══════════════════════════════════════════╣
-║  Name    : zjrcn2016-lang-zjr            ║
+║  Name    : Sako                          ║
 ║  Class   : Vibe Coder / AI Explorer      ║
 ║  World   : The Net                       ║
 ║  Status  : [ ACTIVE ] Learning AI        ║
@@ -64,10 +64,10 @@
 
 ![stats](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,19,20&height=40&text=STATS.EXE&fontSize=18&fontColor=b700ff&animation=fadeIn)
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=zjrcn2016-lang&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=b700ff&icon_color=e040fb&text_color=ffffff" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zjrcn2016-lang&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=b700ff&text_color=ffffff" />
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=sakoGenz&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=b700ff&icon_color=e040fb&text_color=ffffff" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakoGenz&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d0d0d&title_color=b700ff&text_color=ffffff" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com?user=zjrcn2016-lang&theme=tokyonight&hide_border=true&background=0d0d0d&stroke=b700ff&ring=e040fb&fire=e040fb&currStreakLabel=b700ff&sideLabels=b700ff&dates=ffffff" />
+<img src="https://github-readme-streak-stats.herokuapp.com?user=sakoGenz&theme=tokyonight&hide_border=true&background=0d0d0d&stroke=b700ff&ring=e040fb&fire=e040fb&currStreakLabel=b700ff&sideLabels=b700ff&dates=ffffff" />
 
 </div>
 
@@ -78,7 +78,7 @@
 
 ![activity-log](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,19,20&height=40&text=ACTIVITY%20LOG&fontSize=18&fontColor=b700ff&animation=fadeIn)
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=zjrcn2016-lang&bg_color=0d0d0d&color=b700ff&line=e040fb&point=7b00d4&area=true&hide_border=true&theme=react-dark)](https://github.com/zjrcn2016-lang)
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sakoGenz&bg_color=0d0d0d&color=b700ff&line=e040fb&point=7b00d4&area=true&hide_border=true&theme=react-dark)](https://github.com/sakoGenz)
 
 </div>
 
@@ -104,9 +104,9 @@
 
 <!-- Snake animation -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zjrcn2016-lang/zjrcn2016-lang/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zjrcn2016-lang/zjrcn2016-lang/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/zjrcn2016-lang/zjrcn2016-lang/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sakoGenz/sakoGenz/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sakoGenz/sakoGenz/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/sakoGenz/sakoGenz/output/github-contribution-grid-snake-dark.svg" />
 </picture>
 
 </div>
