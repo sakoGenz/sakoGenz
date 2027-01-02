@@ -43,6 +43,19 @@
 
 ---
 
+<!-- LANGUAGES -->
+<div align="center">
+
+![languages](https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,19,20&height=40&text=LANGUAGES&fontSize=18&fontColor=b700ff&animation=fadeIn)
+
+**Communication languages:** English · Mandarin · Cantonese
+<br />
+**沟通语言：** 英语 · 普通话 · 粤语
+
+</div>
+
+---
+
 <!-- TECH STACK -->
 <div align="center">
 
